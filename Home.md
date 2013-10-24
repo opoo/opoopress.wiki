@@ -1,4 +1,4 @@
-Welcome to the opoopress wiki! See download links and full documentation at <http://www.opoopress.com/>.
+Welcome to the OpooPress wiki! See download links and full documentation at <http://www.opoopress.com/>.
 
 ## Links
-- [[Who Use OpooPress]]?
+- [[Who is using OpooPress]]?
