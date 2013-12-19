@@ -1,0 +1,1 @@
+[kangfoo's 博客](http://kangfoo.u.qiniudn.com/) - [@kangfoo](http://weibo.com/773274886)  
