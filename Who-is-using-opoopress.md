@@ -1,1 +1,3 @@
-[kangfoo's 博客](http://kangfoo.u.qiniudn.com/) - [@kangfoo](http://weibo.com/773274886)  
+您在使用 OpooPress 吗? 请加入以下列表，让我们感受 OpooPress 的成长！
+- [kangfoo's 博客](http://kangfoo.u.qiniudn.com/) - [@kangfoo](http://weibo.com/773274886)
+- [Opoo.org](http://opoo.org/) - [@opoo](https://github.com/opoo) - 一个专注于计算机软件、编程语言、项目管理、开源产品、互联网科技等的原创 IT 技术博客。
