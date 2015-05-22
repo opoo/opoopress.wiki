@@ -4,3 +4,4 @@
 - [Linuno 杂谈](http://lin.uno/) - [@linuno](https://github.com/linuno) - 一个科技类文摘网站。
 - [混世魔王的技术博客](http://hsmw.opoo.info/) - 混世魔王 - 创新黑客产业,研究黑客技术,黑帽SEO,英文站优化,偶尔玩下程序破解病毒木马分析。
 - [法学子庄](http://ouyangs.tk/) - [@lawzizhuang](https://github.com/lawzizhuang) - 念念不忘，必有回响。
+- [Éric Le Merdy](http://eric.lemerdy.name) - [@ericlemerdy](https://github.com/ericlemerdy)
